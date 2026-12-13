@@ -46,7 +46,7 @@ This tool handles cloud credentials, so the design is deliberately boring and au
 
 | Field | Meaning |
 | --- | --- |
-| `ocpus` / `memory_in_gbs` | Shape size (Always Free ceiling: 4 OCPU / 24 GB total) |
+| `ocpus` / `memory_in_gbs` | Shape size (Always Free ceiling: 2 OCPU / 12 GB total since June 2026, halved from 4/24) |
 | `capacity_wait_min/max` | Random retry interval on "Out of capacity" (default 180–300s) |
 | `error_wait` | Wait after other errors; doubled on HTTP 429 |
 | `telegram_bot_token` / `telegram_chat_id` | Optional success notification |
@@ -58,7 +58,7 @@ This tool handles cloud credentials, so the design is deliberately boring and au
 
 **How long until success?** Minutes to weeks depending on region. San Jose/Tokyo are the hardest; less popular home regions succeed far faster. The tool logs every attempt with timestamps.
 
-**Does it create paid resources?** It launches exactly the shape in your config. Stay within Always Free limits (≤4 OCPU, ≤24 GB, ≤200 GB boot volume total) and it stays free. You are responsible for your config values.
+**Does it create paid resources?** It launches exactly the shape in your config. Stay within Always Free limits (≤2 OCPU, ≤12 GB total across all A1 instances, ≤200 GB boot volume total) and it stays free. You are responsible for your config values.
 
 ## License
 

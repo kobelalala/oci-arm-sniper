@@ -85,8 +85,8 @@ def main():
     image = choose("Image:", images[:5],
                    lambda i: f"{i.display_name} ({i.time_created:%Y-%m-%d})")
 
-    ocpus = ask("OCPUs (Always Free max 4 total)", "2")
-    memory = ask("Memory GB (Always Free max 24 total)", "12")
+    ocpus = ask("OCPUs (Always Free max 2 total)", "2")
+    memory = ask("Memory GB (Always Free max 12 total)", "12")
     ssh_key = ask("SSH public key (paste contents of ~/.ssh/id_rsa.pub, "
                   "blank to skip)", "")
     tg_token = ask("Telegram bot token for notifications (blank to skip)", "")
@@ -172,8 +172,8 @@ def manual_mode():
     ad = ask("Availability domain")
     subnet_id = ask_ocid("subnet_id")
     image_id = ask_ocid("image_id")
-    ocpus = ask("OCPUs (Always Free max 4 total)", "2")
-    memory = ask("Memory GB (Always Free max 24 total)", "12")
+    ocpus = ask("OCPUs (Always Free max 2 total)", "2")
+    memory = ask("Memory GB (Always Free max 12 total)", "12")
     ssh_key = ask("SSH public key (blank to skip)", "")
     cfg = {
         "oci_config_file": oci_config_file,

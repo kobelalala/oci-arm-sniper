@@ -25,7 +25,7 @@ Follow these steps exactly:
    (ocid1.tenancy. / ocid1.subnet. / ocid1.image.), then write config.json
    yourself with chmod 600.
 4. Default shape: VM.Standard.A1.Flex, 2 OCPU, 12 GB. Confirm with me
-   before using larger values (Always Free ceiling is 4 OCPU / 24 GB).
+   before using larger values (Always Free ceiling is 2 OCPU / 12 GB total since June 2026).
 5. Ask whether I want Telegram notifications; if yes, ask for bot token
    and chat id and add them to config.json. If no, leave them blank.
 6. Start it in the background (screen/tmux/nohup or systemd), show me the
@@ -55,7 +55,7 @@ https://github.com/kobelalala/oci-arm-sniper
    （ocid1.tenancy. / ocid1.subnet. / ocid1.image. 开头），
    然后你来写 config.json 并 chmod 600。
 4. 默认配置 VM.Standard.A1.Flex、2 OCPU、12 GB。用更大规格前先问我确认
-   （Always Free 上限 4 OCPU / 24 GB）。
+   （Always Free 上限合计 2 OCPU / 12 GB，2026 年 6 月已砍半）。
 5. 问我要不要 Telegram 通知；要就问我要 bot token 和 chat id 写进
    config.json，不要就留空。
 6. 后台启动（screen/tmux/nohup 或 systemd），给我看头几行日志，
