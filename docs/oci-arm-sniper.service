@@ -1,0 +1,13 @@
+[Unit]
+Description=OCI ARM Sniper
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/oci-arm-sniper
+ExecStart=/opt/oci-arm-sniper/run.sh
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target

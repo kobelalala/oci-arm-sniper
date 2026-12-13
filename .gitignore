@@ -1,0 +1,6 @@
+config.json
+sniper.log
+.venv/
+__pycache__/
+*.pem
+.oci/
