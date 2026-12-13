@@ -1,4 +1,6 @@
-# OCI ARM Sniper
+# OCI ARM Sniper — 甲骨文开机脚本 / 甲骨文抢机工具
+
+Oracle Cloud 甲骨文云 Always Free 免费 ARM 实例（VM.Standard.A1.Flex）自动抢机脚本：解决 "Out of host capacity" 没容量问题，容量释放自动开机。甲骨文开机脚本、OCI 抢机、甲骨文免费服务器、A1 Flex 抢容量、Oracle ARM sniper。
 
 Retry launching an Oracle Cloud **Always Free** `VM.Standard.A1.Flex` (ARM) instance until capacity frees up — with a foolproof setup wizard that auto-discovers your tenancy, availability domain, subnet, and image. No OCID copy-pasting.
 
@@ -59,6 +61,10 @@ This tool handles cloud credentials, so the design is deliberately boring and au
 **How long until success?** Minutes to weeks depending on region. San Jose/Tokyo are the hardest; less popular home regions succeed far faster. The tool logs every attempt with timestamps.
 
 **Does it create paid resources?** It launches exactly the shape in your config. Stay within Always Free limits (≤2 OCPU, ≤12 GB total across all A1 instances, ≤200 GB boot volume total) and it stays free. You are responsible for your config values.
+
+## Keywords 关键词
+
+甲骨文开机脚本 · 甲骨文抢机 · OCI 抢机脚本 · 甲骨文免费 ARM · Oracle Cloud Always Free · VM.Standard.A1.Flex · A1 Flex 没容量 · Out of host capacity · 甲骨文免费服务器 · OCI ARM sniper · Oracle capacity retry · 甲骨文刷机脚本 · 圣何塞抢机 · 东京抢机
 
 ## License
 
